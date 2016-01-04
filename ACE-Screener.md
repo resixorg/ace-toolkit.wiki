@@ -1,27 +1,27 @@
-The ACE Screener is the first product developed in the ACE Toolkit. The 
+The ACE Screener is the first product developed in the ACE Toolkit.  
 
 ## Value Proposition
-The value proposition and functionality that the ACE Toolkit provides is explained through the Stanford Research Institute NABC model (Need, Approach, Benefit, Cost) (however omitting the "Cost").
+The value proposition and functionality that the ACE Screener provides is explained through the Stanford Research Institute NABC model (Need, Approach, Benefit, Cost) (however omitting the "Cost").
 
 ### Need
 Being able to screen people for ACEs in an easy and convenient way is important as the results of such screenings can help people live better lives through informed follow-up actions.
 
 ### Approach
-The ACE Toolkit provides an interactive web-application that allows for the easy and anonymous screening of ACEs across smartphones, tablets, and web-browsers using scientifically-validated questionnaires.
+The ACE Screener provides an interactive web-application that allows for the easy and anonymous screening of ACEs across smartphones, tablets, and web-browsers using scientifically-validated questionnaires.
 
 ### Benefit
-The ACE Toolkit provides:
-- the individual with a simple and convenient tool for screening him/herself (and saving the results for later use). 
+The ACE Screener provides:
+- the individual with a simple and convenient tool for screening him/herself (and saving the results locally for later use). 
 - therapists, teachers, and other professionals with the tools needed to screen multiple people in a single session and have the results presented in easy-to-read reports.
 - organizations the means to easily embed an ACE screener into their own intranets, websites, and web-based tools, thus making able a context-relevant screening for ACEs without having to implement a screener themselves.
 
 ## Anonymity
-The ACE Toolkit is developed on a principle of _most anonymity first_, and it does not rely on transmitting and saving data on a server to work.
+The ACE Screener is developed on a principle of _most anonymity first_, and it does not rely on transmitting and saving data on a server to work.
 
-In its default configuration, the ACE Toolkit ensures maximum anonymity for the person being screened. It does so by confining all the information entered by the user (as well as all the computations performed on the information) within the user's browser, without sending it across the internet _unless_ the user wishes to send the data back to some backend server.
+In its default configuration, the ACE Screener ensures maximum anonymity for the person being screened. It does so by confining all the information entered by the user (as well as all the computations performed on the information) within the user's browser, without sending it across the internet _unless_ the user wishes to send the data back to some backend server.
 
 ## User Experience and Functionality
-The following is some of the user experience (UX) and functionality that the ACE Toolkit is expected to present in its first stable release (subject to change as the project evolves):
+The following is some of the user experience (UX) and functionality that the ACE Screener is expected to present in its first stable release (subject to change as the project evolves):
 * An intuitive, simple, lean and coherent user experience 
 * Cross-device and cross-browser support
 * Most anonymity first
@@ -32,7 +32,7 @@ The following is some of the user experience (UX) and functionality that the ACE
   * Support multiple languages (with initial focus on English, Spanish, Russian, French, and German)
 
 ## Roadmap
-The roadmap for the ACE Toolkit is as follows:
+The roadmap for the ACE Screener is as follows:
 
 | Version | When | Description |
 |---------|------|-------------|
