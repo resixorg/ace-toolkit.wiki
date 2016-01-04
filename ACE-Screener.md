@@ -1,4 +1,6 @@
-The ACE Screener is the first product developed in the ACE Toolkit.  
+The ACE Screener provides an interactive web-application that allows for the easy and anonymous screening of ACEs across smartphones, tablets, and web-browsers using scientifically-validated questionnaires.
+
+(The ACE Screener is the first product developed in the ACE Toolkit.)
 
 ## Value Proposition
 The value proposition and functionality that the ACE Screener provides is explained through the Stanford Research Institute NABC model (Need, Approach, Benefit, Cost) (however omitting the "Cost").
